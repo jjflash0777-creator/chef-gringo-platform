@@ -59,7 +59,7 @@ test("five mother-sauce recipe pages exist with derivatives, scaling notes, and 
 
 test("recipes index lists the five sauces and no longer previews the category as coming later", async () => {
   const recipes = await readFile(new URL("../app/recipes/page.tsx", import.meta.url), "utf8");
-  assert.match(recipes, /Seven complete recipes/);
+  assert.match(recipes, /Eight complete recipes/);
   for (const slug of ["bechamel", "veloute", "espagnole", "sauce-tomate", "hollandaise"]) {
     assert.match(recipes, new RegExp(`/recipes/${slug}`));
   }

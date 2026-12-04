@@ -3,10 +3,15 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Recipes",
-  description: "Seven complete recipes: two published features and the five mother sauces. No filler cards pretending to be a library.",
+  description: "Eight complete recipes: two published features, the five mother sauces, and the first step-by-step recipe post. No filler cards pretending to be a library.",
 };
 
 const recipes = [
+  {
+    href: "/recipes/lollipop-lamb-chops",
+    title: "Lollipop Lamb Chops with Sticky Glaze",
+    note: "Complete step-by-step recipe: frenched rib chops, soy-ginger-honey glaze split half-marinade / half-glaze, sear naked and glaze after. Medium-rare 130°F after rest. Kitchen-test logs are not in this repository.",
+  },
   {
     href: "/knowledge/dishes/carbonara",
     title: "Carbonara",
@@ -51,7 +56,7 @@ export default function RecipesPage() {
     <div className="page-shell container">
       <p className="breadcrumbs"><Link href="/">Home</Link> / Recipes</p>
       <p className="eyebrow">The published recipe shelf</p>
-      <h1>Seven complete recipes. Not a tested library.</h1>
+      <h1>Eight complete recipes. Not a tested library.</h1>
       <p className="lede">Chef Gringo publishes a recipe when it is complete enough to cook. “Complete” means ingredients, steps, and yield are on the page. It does not mean a kitchen-test log exists in this repository.</p>
       <ol className="cg-hub-list">
         {recipes.map((recipe) => (
