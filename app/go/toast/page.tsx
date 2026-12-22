@@ -45,7 +45,7 @@ export default function ToastCampaignPage() {
             <a className={styles.primary} href={TOAST_REFERRAL} target="_blank" rel="sponsored noreferrer" data-event="affiliate_click" data-content-id={TOAST_CONTENT_ID} data-product-id="toast:pos" data-placement="hero">See the Toast offer →</a>
             <a className={styles.secondary} href="#fit">Is Toast a fit?</a>
           </div>
-          <p className={styles.offer}><strong>$500 off Toast hardware</strong> through the current Toast Advocates referral offer. Terms and eligibility apply.</p>
+          <p className={styles.offer}><strong>Up to $500 off Toast hardware</strong> for eligible new customers through the current Toast Advocates referral offer. Terms and eligibility apply.</p>
         </div>
       </section>
 
@@ -100,9 +100,9 @@ export default function ToastCampaignPage() {
 
       <section className={styles.offerSection}>
         <p className={styles.kicker}>Current Chef Gringo referral offer</p>
-        <h2>$500 off Toast hardware.</h2>
+        <h2>Up to $500 off Toast hardware.</h2>
         <p>Use Chef Gringo’s Toast referral route to see the current offer and continue with Toast. Toast’s terms and eligibility determine the final offer.</p>
-        <p>Offer details as documented in Toast Advocates program material (August 2026); confirm the current offer with Toast before acting.</p>
+        <p>Offer details checked against Toast’s Advocates terms on December 21, 2026: a one-time hardware discount of up to $500 for eligible new customers referred before signing, limited-time and subject to change. Confirm the current offer with Toast before acting.</p>
         <a className={styles.offerButton} href={TOAST_REFERRAL} target="_blank" rel="sponsored noreferrer" data-event="affiliate_click" data-content-id={TOAST_CONTENT_ID} data-product-id="toast:pos" data-placement="offer">See the Toast offer →</a>
         <p className={styles.disclosure}>Chef Gringo participates in the Toast Advocates referral program and may receive compensation if a qualifying referred business becomes a Toast customer. This commercial relationship does not determine Chef Gringo’s recommendations.</p>
       </section>
