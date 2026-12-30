@@ -3,6 +3,7 @@ import Link from "next/link";
 import { PartnerBand } from "./components/PartnerBand";
 import { FieldNotesCapture } from "./components/FieldNotesCapture";
 import { RecipeOfTheDay } from "./components/RecipeOfTheDay";
+import { LatestArticles } from "./components/LatestArticles";
 import { brandImages } from "./home/brand-images";
 import { editorialFeatures, latestEditorial } from "./lib/editorial-registry";
 import { DOWNLOAD_PRODUCTS } from "./lib/downloads";
@@ -165,6 +166,7 @@ export default function Home() {
             <Link href="/learn">All guides &amp; charts →</Link>
           </div>
           <RecipeOfTheDay initialInstant={new Date().toISOString()} />
+          <LatestArticles initialInstant={new Date().toISOString()} />
           <div className="cg-food-note-rail" aria-label="Latest Chef Gringo posts">
             {morePosts.map((post) => (
               <article key={post.href}>

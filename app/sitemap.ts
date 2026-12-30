@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { marketplaceCatalog } from "./marketplace/catalog";
 import { editorialRoutes } from "./lib/editorial-registry";
+import { publishedArticles } from "./lib/articles";
 
 const routes = [
   "",
@@ -56,5 +57,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${base}/marketplace/products/${product.id}`,
     changeFrequency: "monthly" as const,
   }));
-  return [...staticRoutes, ...productRoutes];
+  // Articles are date-gated (app/lib/articles.ts): only the ones
+  // whose publishDate has arrived in America/New_York are listed,
+  // so the sitemap grows on its own as the daily drops land.
+  const articleRoutes = [
+    { url: `${base}/articles`, changeFrequency: "daily" as const },
+    ...publishedArticles(new Date()).map((article) => ({
+      url: `${base}/articles/${article.slug}`,
+      lastModified: new Date(`${article.publishDate}T12:00:00Z`),
+      changeFrequency: "monthly" as const,
+    })),
+  ];
+  return [...staticRoutes, ...productRoutes, ...articleRoutes];
 }
