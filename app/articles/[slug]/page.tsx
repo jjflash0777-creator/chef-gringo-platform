@@ -19,7 +19,7 @@ export async function generateMetadata({
   const article = publishedArticleBySlug(slug, new Date());
   if (!article) return {};
   return {
-    title: `${article.title} | Chef Gringo`,
+    title: article.title,
     description: article.dek,
     openGraph: {
       title: article.title,

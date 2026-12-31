@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { latestEditorial } from "../lib/editorial-registry";
+import { LatestPostLinkCard } from "../components/LatestPost";
 import { PARTNER_SHOWCASE } from "../lib/partners";
 import { DOWNLOAD_PRODUCTS } from "../lib/downloads";
 import styles from "./links.module.css";
@@ -31,12 +31,6 @@ const groups: readonly { heading: string; cards: readonly LinkCard[] }[] = [
   {
     heading: "Latest",
     cards: [
-      {
-        href: latestEditorial.href,
-        tag: "Latest post",
-        title: latestEditorial.title,
-        detail: latestEditorial.summary,
-      },
       {
         href: "/recipes",
         tag: "Recipes",
@@ -141,6 +135,18 @@ export default function LinksPage() {
         <section key={group.heading} className={styles.group}>
           <h2 className={styles.groupHeading}>{group.heading}</h2>
           <div className={styles.cardList}>
+            {group.heading === "Latest" && (
+              <LatestPostLinkCard
+                initialInstant={new Date().toISOString()}
+                classes={{
+                  card: styles.card,
+                  tag: styles.cardTag,
+                  title: styles.cardTitle,
+                  detail: styles.cardDetail,
+                  arrow: styles.cardArrow,
+                }}
+              />
+            )}
             {group.cards.map((card) =>
               card.external ? (
                 <a key={card.href + card.title} href={card.href} target="_blank" rel="noreferrer" className={styles.card}>

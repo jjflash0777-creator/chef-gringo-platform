@@ -11,7 +11,8 @@ test("homepage tells the blog story through the hero and the latest post (2026-1
   const hero = page.match(/<section className="cg-approved-hero"([\s\S]*?)<\/section>/)?.[0] ?? "";
   assert.match(hero, /working chef/);
   assert.match(hero, /actually worth buying/);
-  assert.match(hero, /latestEditorial\.title/);
+  assert.match(hero, /LatestPostBoard/);
+  assert.match(hero, /LatestPostButton/);
   assert.doesNotMatch(page, /<HomepageIntake/);
   assert.doesNotMatch(page, /Hospitality intelligence|Know More\. Waste Less/);
   assert.doesNotMatch(page, /Powerful AI|unlock your potential|revolutionary platform/i);
@@ -19,7 +20,7 @@ test("homepage tells the blog story through the hero and the latest post (2026-1
 
 test("homepage surfaces the blog grid, the Foundations track, and downloads", () => {
   for (const copy of [
-    "latestEditorial",
+    "LatestPostBoard",
     "Foundations of Flavor, in order",
     "Latest posts",
     "DOWNLOAD_PRODUCTS",

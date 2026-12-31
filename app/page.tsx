@@ -4,8 +4,9 @@ import { PartnerBand } from "./components/PartnerBand";
 import { FieldNotesCapture } from "./components/FieldNotesCapture";
 import { RecipeOfTheDay } from "./components/RecipeOfTheDay";
 import { LatestArticles } from "./components/LatestArticles";
+import { LatestPostBoard, LatestPostButton } from "./components/LatestPost";
 import { brandImages } from "./home/brand-images";
-import { editorialFeatures, latestEditorial } from "./lib/editorial-registry";
+import { editorialFeatures } from "./lib/editorial-registry";
 import { DOWNLOAD_PRODUCTS } from "./lib/downloads";
 import { PUBLISHED_RECIPES } from "./lib/recipe-registry";
 
@@ -109,7 +110,7 @@ export default function Home() {
             <h1 id="approved-home-title">Recipes, technique, and the tools <em>actually worth buying.</em></h1>
             <p className="cg-approved-hero-copy">Written by a working culinary director. No generic marketing language, no invented experience — what works in a real kitchen, and what it costs when it doesn&apos;t.</p>
             <div className="cg-approved-actions">
-              <Link className="cg-button cg-button-primary" href={latestEditorial.href}>Read the latest post <span aria-hidden="true">→</span></Link>
+              <LatestPostButton initialInstant={new Date().toISOString()} />
               <Link className="cg-button cg-button-secondary" href="/recipes">Browse the recipes</Link>
             </div>
             <ul className="cg-hero-proof" aria-label="What is on the site">
@@ -119,17 +120,7 @@ export default function Home() {
               <li><strong>{DOWNLOAD_PRODUCTS.length} working toolkits</strong> in Downloads</li>
             </ul>
           </div>
-          <aside className="cg-home-v4-hero-board" aria-label="Latest post">
-            <div className="cg-approved-quote">
-              <strong>{latestEditorial.title}</strong>
-              <small>{latestEditorial.section}</small>
-            </div>
-            <div className="cg-home-v4-proof-card">
-              <span>Latest post</span>
-              <p>{latestEditorial.summary}</p>
-              <Link href={latestEditorial.href}><strong>Read it →</strong></Link>
-            </div>
-          </aside>
+          <LatestPostBoard initialInstant={new Date().toISOString()} />
         </div>
       </section>
 

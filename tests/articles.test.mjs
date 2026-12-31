@@ -65,3 +65,18 @@ test("articleDateLabel renders the stamped date", () => {
   assert.equal(articleDateLabel("2026-12-31"), "December 31, 2026");
   assert.equal(articleDateLabel("2027-01-11"), "January 11, 2027");
 });
+
+test("latest post follows the newest published article, falling back to the newest editorial feature", async () => {
+  const { latestPost } = await import("../app/lib/latest-post.ts");
+  // Before the first article drops, the hero points at the flagship.
+  const before = latestPost(new Date("2026-12-31T04:59:00Z"));
+  assert.equal(before.href, "/learn/mother-sauces-foundations-of-flavor");
+  // On Dec 31 in New York, Elderberry Syrup takes over.
+  const dayOne = latestPost(new Date("2026-12-31T05:00:00Z"));
+  assert.equal(dayOne.href, "/articles/elderberry-syrup");
+  assert.equal(dayOne.title, "Elderberry Syrup: The Winter Syrup, Made Right");
+  // On Jan 2, the Jan 2 article is the latest — the hero never goes stale.
+  const later = latestPost(new Date("2027-01-02T12:00:00Z"));
+  assert.ok(later.href.startsWith("/articles/"));
+  assert.equal(later.publishedAt, "2027-01-02");
+});
