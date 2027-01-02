@@ -2,38 +2,39 @@ import type { Article } from "../../lib/articles.ts";
 
 export const thymeSteam: Article = {
   slug: "thyme-steam",
-  title: "Thyme Steam: The Towel-Tent Steam",
-  dek: "Chest congestion sitting on you like a wet blanket? The answer is already in your spice rack — thyme, hot water, and a towel.",
+  title: "Thyme: Keep the Aromatics in the Kitchen",
+  dek: "Thyme brings a woodsy, savory note to winter soups and broths. Enjoy its flavor without leaning over a bowl of hot water.",
   category: "The Home Apothecary",
-  heroImage: "/images/editorial/articles/thyme-steam.webp",
-  heroImageAlt: "Leaning over a bowl of thyme steam under a towel tent, steam rising",
+  heroImage: "/images/editorial/articles/ginger-tea.webp",
+  heroImageAlt: "A warm drink being poured into a mug, with lemon and honey beside it",
   publishDate: "2027-01-06",
   body: [
     {
       type: "paragraph",
-      text: "Chest feels like somebody parked a truck on it? Before you reach for anything fancy, reach for the thyme. It's already in your kitchen.",
+      text: "Thyme is one of those small ingredients that carries a big dish. A few sprigs can make a pot of chicken broth, beans or roast vegetables smell like a kitchen worth coming home to.",
     },
     {
       type: "paragraph",
-      text: "Thyme is not just for roast chicken. Herbalists have reached for it for coughs and congested chests for centuries — it's been traditionally used as an expectorant, the kind of herb used to help loosen things up so you can actually clear them out. The compound behind that reputation is thymol, the same stuff that makes thyme smell like thyme. The steam is just the delivery truck: hot water lifts the aromatics straight up into your chest and sinuses.",
+      text: "Thyme is traditionally used in herbal preparations. Its aromatic compound thymol contributes to its characteristic scent. That history does not establish that inhaling steam relieves congestion or speeds recovery from a cold.",
     },
+    { type: "heading", text: "Put thyme to work" },
     {
-      type: "card",
-      title: "Thyme Steam — the method",
+      type: "list",
       items: [
-        "You need: a handful of fresh thyme, or 2 tbsp dried",
-        "A bowl of just-boiled water",
-        "One big towel",
-        "1. Drop the thyme into the hot water.",
-        "2. Lean over the bowl, towel tented over your head.",
-        "3. Eyes closed. Breathe slow, 5 to 10 minutes.",
-        "4. Come up for air whenever you need to.",
+        "Add a few sprigs of thyme to a simmering soup or stock; remove the woody stems before serving.",
+        "Toss fresh thyme leaves with olive oil and vegetables before roasting.",
+        "Finish a warm bowl of broth with a pinch of chopped thyme and a squeeze of lemon for brightness.",
       ],
     },
     {
       type: "note",
+      title: "Skip the towel tent",
+      text: "Do not lean over bowls of hot water for steam inhalation. The NHS and British Burn Association warn that spills can cause severe scalds, particularly for children, and evidence for cold relief is weak. Read their safety warning at https://www.royaldevon.nhs.uk/news/nhs-and-british-burn-association-issue-public-safety-warning-steam-inhalation-causes-burns/",
+    },
+    {
+      type: "note",
       title: "Keep it safe",
-      text: "Keep your face a safe distance — steam burns, and it does not care that you're already miserable. Not for small children. Stop if you feel dizzy. This is traditional-use education, not medical advice. Herbs interact with medications — check with your clinician or pharmacist, especially if pregnant, nursing, or on prescriptions.",
+      text: "This is traditional-use education, not medical advice. Enjoy warm foods and drinks as comfort, allow them to cool before drinking, and consult a healthcare professional about persistent or worsening symptoms. Trouble breathing or chest pain requires urgent medical attention.",
     },
   ],
 };

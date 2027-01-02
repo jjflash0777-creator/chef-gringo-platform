@@ -2,38 +2,41 @@ import type { Article } from "../../lib/articles.ts";
 
 export const holidayRoastTemps: Article = {
   slug: "holiday-roast-temps",
-  title: "Holiday Roast Temps: Pull Temps, Not Serving Temps",
-  dek: "The only chart you need between now and New Year's. Every holiday roast disaster is a temperature problem wearing a timing costume.",
+  title: "Holiday Roast Temps: A Thermometer, Not a Timer",
+  dek: "Know the USDA minimums before you pull a roast. Rest for quality, and never rely on a guessed carryover temperature for safety.",
   category: "Reference Chart",
   heroImage: "/images/editorial/articles/holiday-roast-temps.webp",
-  heroImageAlt: "Sliced medium-rare standing rib roast fanned on a dark board with flaky salt",
+  heroImageAlt: "Sliced standing rib roast fanned on a dark board with flaky salt",
   publishDate: "2027-01-03",
   body: [
     {
       type: "paragraph",
-      text: "Every holiday roast disaster I've ever seen was a temperature problem wearing a timing costume. “Twenty minutes per pound” is a guess. The pull temps below are the whole game — pull early, rest long, slice happy.",
+      text: "Every holiday roast disaster I've ever seen was a temperature problem wearing a timing costume. Minutes per pound are an estimate. A thermometer is your best friend.",
     },
     {
       type: "paragraph",
-      text: "These are pull temps, not serving temps: the temperature at which the roast comes out of the oven. A big roast climbs about 10°F while it rests on the counter — carryover is real, and that climb is not a detail. It's the difference between rosy and gray.",
+      text: "Carryover cooking is real, but the temperature rise during resting depends on the cut, its size and cooking conditions. For a home kitchen, reach the USDA safe minimum before removing meat from the heat. Use resting for quality, not as a gamble on food safety.",
     },
     {
       type: "card",
-      title: "Holiday Roast Temps — pull temps, not serving temps",
+      title: "USDA minimum temperatures for home cooks",
       items: [
-        "Beef rib roast — rare pull 115°F / medium-rare pull 125°F / medium pull 135°F",
-        "Beef tenderloin — pull 125°F for medium-rare",
-        "Pork loin — pull 140°F, rest to 145°F",
-        "Leg of lamb — pull 130°F for medium-rare",
-        "Turkey — 155°F in the thigh, rest to 165°F",
-        "Ham (pre-cooked) — warm to 140°F",
-        "Rest every roast at least 20 minutes. Carryover is real — a big roast climbs 10°F sitting on the counter.",
-        "A thermometer is cheaper than a ruined roast.",
+        "Whole-cut beef rib roast or tenderloin — at least 145°F before removing from heat, then rest at least 3 minutes.",
+        "Whole-cut pork loin, leg of lamb or veal roast — at least 145°F before removing from heat, then rest at least 3 minutes.",
+        "Ground beef, pork, lamb and veal — 160°F.",
+        "Turkey and other poultry — 165°F. For whole turkey, check the thickest part of the breast and innermost thigh and wing; stuffing must also reach 165°F.",
+        "Fully cooked ham — reheat to 140°F for whole or half cooked, vacuum-packaged ham from a federally inspected plant (or canned ham); otherwise reheat to 165°F. Follow the label for product-specific instructions.",
+        "Leftovers — reheat to 165°F.",
       ],
     },
     {
       type: "paragraph",
-      text: "Save the chart. Cook to the number, rest without apology, and let the minutes-per-pound chart retire.",
+      text: "Rest according to the roast's size and your desired eating quality, meeting any required safety rest first. Take temperatures in the thickest part, avoiding bone. Do not count on an exact rise of 10°F during the rest.",
+    },
+    {
+      type: "note",
+      title: "Reference",
+      text: "USDA Food Safety and Inspection Service: What is a safe internal temperature for cooking meat and poultry? https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry",
     },
   ],
 };
