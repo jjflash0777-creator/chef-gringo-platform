@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleBody } from "../../components/ArticleBody";
+import { FieldNotesCapture } from "../../components/FieldNotesCapture";
 import { RelatedPosts } from "../../components/RelatedPosts";
 import { articleDateLabel, publishedArticleBySlug, publishedArticles } from "../../lib/articles";
 
@@ -67,6 +68,10 @@ export default async function ArticlePage({
 
       <div className="editorial-body">
         <ArticleBody blocks={article.body} />
+        <FieldNotesCapture
+          heading="One useful thing, every week."
+          copy="Field Notes is my weekly letter — a technique, a chart, or a mistake worth not repeating. No fluff, no spam, unsubscribe whenever."
+        />
         {more.length > 0 ? (
           <RelatedPosts
             heading="More from the articles desk"
